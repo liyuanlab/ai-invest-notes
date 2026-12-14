@@ -1,6 +1,6 @@
 # 回测结论怎样才算数：一个多因子研究系统的方法论审计、策略擂台与前向记录（技术报告 No.1）
 
-> 历元 Antares · 2026-11-27 · 配套开源：[backtest-audit](https://github.com/antares-liyuan/backtest-audit)（方法论审计组件）· [forward-record](https://github.com/antares-liyuan/forward-record)（前向记录）
+> 历元 Antares · 2026-11-27 · 配套开源：[backtest-audit](https://github.com/LiYuanLab/backtest-audit)（方法论审计组件）· [forward-record](https://github.com/LiYuanLab/forward-record)（前向记录）
 > 本文讨论研究方法与工程做法，不构成任何投资建议；文中模型与组合均为研究用途，模拟盘为纸面记账。
 
 ## 摘要
@@ -118,7 +118,7 @@
 
 **公开。** 决策满 30 天、且同一组合下一次月度调仓已经锁定后，公开上一期的原文、随机盐和成交结果。月中的清出不算，以免提前暴露当期持仓。
 
-**复算。** 公开仓库 [forward-record](https://github.com/antares-liyuan/forward-record) 附一个只用 Python 标准库的 `verify.py`，任何人克隆后运行即可核对哈希链和每份公开原文。机制上线前已经成交的 3 期也入了账，但标为补录，不计入前向记录；第一条计入的记录是 2026 年 12 月末的月度调仓。
+**复算。** 公开仓库 [forward-record](https://github.com/LiYuanLab/forward-record) 附一个只用 Python 标准库的 `verify.py`，任何人克隆后运行即可核对哈希链和每份公开原文。机制上线前已经成交的 3 期也入了账，但标为补录，不计入前向记录；第一条计入的记录是 2026 年 12 月末的月度调仓。
 
 ## 六、局限
 
@@ -135,7 +135,7 @@
 
 这套机制没有让任何一个模型变得更赚钱，它只是让「这个结论能不能信」有了明确的答案，并且把答案的依据公开出来。在一个 12 家明星公司都没有审计业绩的赛道里，我们认为这是一个小团队能做、也应该做的事。
 
-方法论审计组件已经开源：[backtest-audit](https://github.com/antares-liyuan/backtest-audit)（口径卡格式、九条检查、复核时效、引用一致、文稿核对；单文件、只用 Python 标准库），可以用同样的清单检查你自己的回测。我们用内部 13 张真实口径卡对照过，开源版与系统内的判定逐项一致。前向记录见 [forward-record](https://github.com/antares-liyuan/forward-record)。
+方法论审计组件已经开源：[backtest-audit](https://github.com/LiYuanLab/backtest-audit)（口径卡格式、九条检查、复核时效、引用一致、文稿核对；单文件、只用 Python 标准库），可以用同样的清单检查你自己的回测。我们用内部 13 张真实口径卡对照过，开源版与系统内的判定逐项一致。前向记录见 [forward-record](https://github.com/LiYuanLab/forward-record)。
 
 ---
 

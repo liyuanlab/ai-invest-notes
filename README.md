@@ -1,12 +1,14 @@
-# 历元研究笔记 · Research Notes
+# 历元AI实验室 · AI投资笔记 · AI Invest Notes
 
-历元「研究专栏」的方法论文章。**只讲研究方法和公开数据的历史统计，不涉及具体股票，不构成投资建议。**
+历元AI实验室（LiYuanLab）的投资研究方法论文章：AI 与量化 × 基本面研究怎么做、结论怎么验证。**只讲研究方法和公开数据的历史统计，不涉及具体股票，不构成投资建议。**
 
 文章同步发布于雪球「历元Antares」和微信公众号「历元智能投研」。
 
+> 2026-12-14 起仓库由 `research-notes` 更名为 `ai-invest-notes`（旧链接自动跳转）。
+
 ## 📌 置顶
 
-**[技术报告 No.1 · 回测结论怎样才算数：方法论审计、策略擂台与前向记录](articles/2026-11-27-backtest-credibility-tech-report-01.md)**（2026-11-27）——每个被引用的回测结论都过九条清单；新模型要用事先登记的规则和前向记录证明自己；模拟盘每次调仓先锁定、后成交、再公开复算。配套开源 [backtest-audit](https://github.com/antares-liyuan/backtest-audit)、[forward-record](https://github.com/antares-liyuan/forward-record)。
+**[技术报告 No.1 · 回测结论怎样才算数：方法论审计、策略擂台与前向记录](articles/2026-11-27-backtest-credibility-tech-report-01.md)**（2026-11-27）——每个被引用的回测结论都过九条清单；新模型要用事先登记的规则和前向记录证明自己；模拟盘每次调仓先锁定、后成交、再公开复算。配套开源 [backtest-audit](https://github.com/LiYuanLab/backtest-audit)、[forward-record](https://github.com/LiYuanLab/forward-record)。
 
 **[个人 AI 自动交易研究方案（以股票为主）](articles/2026-11-24-ai-trading-research-plan.md)**（2026-11-24）——让 AI 负责研究、筛选和复盘；买不买、买多少由写死的规则决定；风控是硬代码，AI 改不了。先证明有效再投钱。
 
@@ -29,6 +31,18 @@
 | 2026-11-04 | [高毛利、高 ROE 就是好公司？用 7 年 A 股数据检验 4 条常见选股门槛](articles/2026-11-04-screening-rules.md) | 7年A股数据检验4条常见选股门槛：毛利率越高越好吗？ |
 | 2026-11-02 | [从幻方到 ARK：两家风格相反的机构，公开资料里能学到什么](articles/2026-11-02-huanfang-ark.md) | 幻方与ARK：两家风格相反的机构，公开资料里能学到什么 |
 
+<!-- 以下栏目只在 GitHub 发布, 官网「研究笔记」同步到此为止 -->
+## AI 与投资行业观察
+
+从 [AI安全笔记](https://github.com/LiYuanLab/ai-security-notes)（原技术笔记）迁来的 4 篇：AI 用在投资研究上的工具、公司与评测。
+
+| 日期 | 标题 | 一句话 |
+|---|---|---|
+| 2026-11-27 | [YC 孵化的明星公司，上市后跑赢标普 500 了吗？](articles/2026-11-27-yc-companies-after-ipo.md) | YC 是什么、能上市的有多少、要等多久；16 家美股上市公司上市后对比标普 500，满 3 年无一跑赢 |
+| 2026-11-26 | [12 家 AI 投资初创公司拆解：它们在做什么，各自有什么值得学](articles/2026-11-26-ai-investing-startups.md) | 构建策略、挖掘机会、自主投资三类公司的做法与可借鉴之处；12 家均无经审计的公开业绩 |
+| 2026-11-26 | [股票研究 AI 盲测集：9 类陷阱题](articles/2026-11-26-stock-research-ai-blind-test.md) | 考 AI 做个股研究时会不会编数据、认错标的、用错估值指标；只给选题条件，不点名公司 |
+| 2026-11-23 | [散户用多智能体 AI 能赢过机构吗？一次冷静的拆解](articles/2026-11-23-retail-ai-vs-institutions.md) | 开源社区用多个 AI 智能体模拟交易公司分工，个人投资者靠这个能不能赢过机构的冷静拆解 |
+
 ## 写作原则
 
 - 回测只用当时已经公告的数据（point-in-time），不偷看未来。
@@ -37,6 +51,6 @@
 
 ## 许可
 
-文章与配图采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)：可以转载、引用，请注明出处「历元」，不得用于商业用途。
+文章与配图采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)：可以转载、引用，请注明出处「历元AI实验室（LiYuanLab）」，不得用于商业用途。
 
 <sub>Not financial advice. 本仓库内容为研究方法讨论，作者不具备证券投资咨询资质。</sub>
